@@ -1,7 +1,7 @@
 {
-  "name": "neptune-automation-package-01-1001",
+  "name": "neptuneqa-automation-package-01-1001-default",
   "version": "1.0.0",
-  "description": "Collection of artifacts for use in Development Package end-to-end testing",
+  "description": "neptuneqa-automation-package-01-1001-default",
   "author": "Neptune Software",
   "license": "LicenseRef-LICENSE",
   "private": true,
