@@ -1,6 +1,6 @@
 {
-	"id": "6248262e-234a-4afb-b6f6-0d7f9e2a97b5",
-	"createdAt": "2026-12-01T22:04:05.469Z",
+	"id": "c8672abd-661f-46a2-bf3c-0a96eea7447f",
+	"createdAt": "2026-12-01T22:05:48.554Z",
 	"createdBy": "neptune_bot_agent",
 	"git": {
 		"remote": "https://github.com/rommel-neptune/end2end_test_repo",
@@ -8,7 +8,7 @@
 	},
 	"name": "neptuneqa-automation-package-01-1001-default",
 	"description": null,
-	"ver": "26.12.01.2204",
+	"ver": "26.12.01.2206",
 	"enableCICD": true,
 	"internalReadOnly": false,
 	"oeVersion": null,
