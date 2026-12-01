@@ -1,6 +1,6 @@
 {
-	"id": "c8672abd-661f-46a2-bf3c-0a96eea7447f",
-	"createdAt": "2026-12-01T22:05:48.554Z",
+	"id": "ecc0d9a2-feb2-4cf1-83c9-99e3ecd6f0b7",
+	"createdAt": "2026-12-01T22:08:53.771Z",
 	"createdBy": "neptune_bot_agent",
 	"git": {
 		"remote": "https://github.com/rommel-neptune/end2end_test_repo",
@@ -8,7 +8,7 @@
 	},
 	"name": "neptuneqa-automation-package-01-1001-default",
 	"description": null,
-	"ver": "26.12.01.2206",
+	"ver": "26.12.01.2209",
 	"enableCICD": true,
 	"internalReadOnly": false,
 	"oeVersion": null,
@@ -32,7 +32,13 @@
 	"tile_layout": [],
 	"category": [],
 	"tilegroup_layout": [],
-	"launchpad": [],
+	"launchpad": [
+		{
+			"id": "acc80caf-61ac-4e79-a895-7224bbbf8e30",
+			"name": "neptune-automation-launchpad-01-1001-default",
+			"description": null
+		}
+	],
 	"launchpad_layout": [],
 	"certificates": [],
 	"role": [],
